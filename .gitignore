@@ -1,0 +1,15 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## 配置与运行产物
+.env
+storage/
+logs/
+
+## 其他
+*.swp
+.DS_Store

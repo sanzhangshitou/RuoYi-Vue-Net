@@ -1,0 +1,11 @@
+@RuoYi_Vue_Net_HostAddress = http://localhost:5033
+
+GET {{RuoYi_Vue_Net_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{RuoYi_Vue_Net_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
