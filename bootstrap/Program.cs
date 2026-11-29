@@ -11,7 +11,10 @@ using Serilog.Events;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// 1. 配置：默认值 -> .env（DotNetEnv，不覆盖已有系统环境变量）-> 系统环境变量
+// 1. 配置：config/appsettings*.json -> .env（DotNetEnv，不覆盖已有系统环境变量）-> 系统环境变量
+builder.Configuration
+    .AddJsonFile(Path.Combine("config", "appsettings.json"), optional: true, reloadOnChange: true)
+    .AddJsonFile(Path.Combine("config", $"appsettings.{builder.Environment.EnvironmentName}.json"), optional: true, reloadOnChange: true);
 var envPath = Path.Combine(builder.Environment.ContentRootPath, ".env");
 if (File.Exists(envPath))
 {

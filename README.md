@@ -23,20 +23,26 @@
 
 ```
 .
-├── Auth/              # 登录用户、Token、密码、权限、登录/注册服务
-├── Attributes/        # 权限、操作日志、防重复提交注解
-├── Common/            # 统一响应、分页、异常、i18n、ID/HTTP/字符串工具
-├── Config/            # 配置模型与 .env 加载
-├── Controllers/       # 接口层（Common / Monitor / System）
-├── Docs/              # 开发约定
-├── Entities/          # 路由等视图对象
-├── Infrastructure/    # DB / Redis / 验证码 / Excel / 文件上传
-├── Middleware/        # 异常、CORS、XSS、认证、权限、操作日志、防重
-├── Models/            # 数据库实体
-├── Repositories/      # 数据访问
-├── Services/          # 业务逻辑（System / Monitor 子目录）
-├── Program.cs
-└── .env.example
+├── app/                    # 应用代码
+│   ├── Attributes/         # 权限、操作日志、防重复提交注解
+│   ├── Auth/               # 登录用户、Token、密码、登录/注册服务
+│   ├── Common/             # 统一响应、分页、异常、i18n、ID/HTTP/字符串工具
+│   ├── Config/             # 配置模型与 .env 加载
+│   ├── Controllers/        # 接口层（Common / Monitor / System）
+│   ├── Entities/           # 路由等视图对象
+│   ├── Infrastructure/     # DB / Redis / 验证码 / Excel / 文件上传
+│   ├── Middleware/         # 异常、CORS、XSS、认证、权限、操作日志、防重
+│   ├── Models/             # 数据库实体
+│   ├── Repositories/       # 数据访问
+│   └── Services/           # 业务逻辑（System / Monitor 子目录）
+├── bootstrap/              # 应用入口（Program.cs）
+├── config/                 # 应用配置文件（appsettings*.json）
+├── docs/                   # 开发约定、迁移进度、接口调试
+├── storage/                # 运行产物：logs / upload（已忽略）
+├── Properties/             # 启动配置
+├── .env.example
+├── RuoYi-Vue-Net.csproj
+└── README.md
 ```
 
 ## 快速开始
@@ -67,4 +73,4 @@ dotnet build
 
 - 接口路径、权限字符串、返回结构、Redis key（`login_tokens:`、`captcha_codes:`、`sys_config:`、`sys_dict:` 等）一致
 - 不实现的模块与 Java/Go 当前范围保持一致：代码生成器、Druid 监控、Swagger UI、多数据源、定时任务、服务器监控、缓存监控
-- 行为差异与待确认项见 [todo.md](todo.md)
+- 行为差异与待确认项见 [docs/TODO.md](docs/TODO.md)

@@ -5,7 +5,7 @@
 
 ## 已完成
 
-- 基础框架：`Program.cs`（中间件管线、静态资源 `/profile`、Serilog、JSON camelCase）
+- 基础框架：`bootstrap/Program.cs`（中间件管线、静态资源 `/profile`、Serilog、JSON camelCase）
 - 配置：`config` 默认值 → `.env`（DotNetEnv，保留系统环境变量优先级）→ 系统环境变量
 - 基础设施：Dapper + MySqlConnector（`Db`）、StackExchange.Redis（`Cache`）、SkiaSharp 验证码、ClosedXML Excel、文件上传
 - 统一响应 `AjaxResult` / `TableData` / `BizException`、分页 `PageDomain`、i18n 消息表
@@ -64,7 +64,7 @@
 
 ## 与 Java/Go 对齐的接口清单
 
-见 `Docs/CONVENTIONS.md` 与各控制器；路径与权限串按 Go 版 `routes/*` 一一映射。
+见 `docs/CONVENTIONS.md` 与各控制器；路径与权限串按 Go 版 `routes/*` 一一映射。
 
 ## 后续可做
 

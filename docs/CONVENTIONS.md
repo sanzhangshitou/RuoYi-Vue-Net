@@ -7,7 +7,7 @@
 - 目标框架：`net11.0`；Web：ASP.NET Core（Controller 模式，属性路由）
 - 数据访问：Dapper + MySqlConnector（**不使用 EF Core**，保留 Go 版原生 SQL 语义）
 - 缓存：StackExchange.Redis（封装在 `RuoYi.Infrastructure.Cache`）
-- 根命名空间：`RuoYi`；目录即命名空间（`Controllers`、`Services`、`Repositories`、`Models`、`Entities`、`Middleware`、`Infrastructure`、`Common`、`Config`、`Auth`、`Attributes`）
+- 根命名空间：`RuoYi`；代码统一放在 `app/` 下，命名空间与模块目录对应（`RuoYi.Controllers`、`RuoYi.Services`、`RuoYi.Repositories`、`RuoYi.Models`、`RuoYi.Entities`、`RuoYi.Middleware`、`RuoYi.Infrastructure`、`RuoYi.Common`、`RuoYi.Config`、`RuoYi.Auth`、`RuoYi.Attributes`）
 
 ## 响应与异常
 
